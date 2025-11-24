@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sci-3D Pro: Volumetric Modeler</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts for Themes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Fredoka:wght@400;600&family=Inter:wght@400;600&family=Rye&family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        /* Theme Variables Default */
+        :root {
+            --bg-app-from: #0f172a;
+            --bg-app-to: #020617;
+            --bg-panel: rgba(15, 23, 42, 0.85);
+            --border-panel: rgba(255, 255, 255, 0.08);
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --accent-text: #ffffff;
+            --panel-radius: 1rem;
+            --font-main: 'Inter', ui-sans-serif, system-ui, sans-serif;
+            --shadow-color: rgba(0, 0, 0, 0.3);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: var(--border-panel); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--text-secondary); }
+        
+        body { 
+            margin: 0; 
+            overflow: hidden; 
+            background: linear-gradient(to top, var(--bg-app-to), var(--bg-app-from));
+            background-color: var(--bg-app-from); 
+            color: var(--text-primary);
+            font-family: var(--font-main);
+        }
+        
+        .glass-panel {
+            background: var(--bg-panel);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--border-panel);
+            border-radius: var(--panel-radius);
+            box-shadow: 0 4px 30px var(--shadow-color);
+            transition: all 0.3s ease;
+        }
+
+        /* Theme Transitions */
+        * {
+            transition-property: background-color, border-color, color, fill, stroke;
+            transition-duration: 300ms;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "three/": "https://aistudiocdn.com/three@^0.181.2/",
+    "three": "https://aistudiocdn.com/three@^0.181.2",
+    "three/examples/jsm/loaders/STLLoader": "https://aistudiocdn.com/three@^0.181.2/examples/jsm/loaders/STLLoader.js",
+    "three/examples/jsm/loaders/GLTFLoader": "https://aistudiocdn.com/three@^0.181.2/examples/jsm/loaders/GLTFLoader.js",
+    "three/examples/jsm/loaders/OBJLoader": "https://aistudiocdn.com/three@^0.181.2/examples/jsm/loaders/OBJLoader.js",
+    "three/examples/jsm/exporters/STLExporter": "https://aistudiocdn.com/three@^0.181.2/examples/jsm/exporters/STLExporter.js",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
